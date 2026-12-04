@@ -22,3 +22,13 @@ Rhino 7, 8 and 9 it finds, and connects your AI assistants.
 - **.3dm files without Rhino:** summary, objects, layers, audit, differences between revisions, writing a copy
 
 Every change is one undo step and is read back; deleting and overwriting always ask first.
+
+## Install with an AI agent
+
+Claude Code, Codex, Cursor, Gemini CLI, Cline or any AI assistant that can run commands on your Windows PC can install
+Rhino MCP for you, unattended and without administrator rights. Paste this into it:
+
+> Install Rhino MCP on this Windows PC for me, following https://aecomcps.com/install/rhino.md. Then tell me what to restart.
+
+The steps it follows are in [llms-install.md](llms-install.md) (also at https://aecomcps.com/install/rhino.md). You then
+sign in once in the window that opens and restart your AI assistant.
